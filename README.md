@@ -44,7 +44,7 @@ Este projeto foi desenvolvido com o objetivo de praticar:
 
 ## 📷 Preview
 
-<img src="preview.png" alt="Preview do projeto">
+<img src="preview.png" alt="Preview.png">
 
 ---
 
