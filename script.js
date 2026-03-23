@@ -14,7 +14,7 @@ async function buscarCEP() {
     }
 
     // 🔹 Loading
-    resultado.innerHTML = "Buscando...";
+    resultado.innerHTML = '<p class="loading">Buscando informações...</p>';
     iaDiv.innerHTML = "";
 
     try {
@@ -35,7 +35,7 @@ async function buscarCEP() {
         `;
 
         //  IA SIMULADA
-        iaDiv.innerHTML = "Gerando análise...";
+        iaDiv.innerHTML = '<p class="loading">Gerando análise com IA...</p>';
 
         setTimeout(() => {
             const respostaIA = gerarDescricaoIA(dados);

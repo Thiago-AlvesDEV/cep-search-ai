@@ -1,32 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Fundo */
 body {
-    font-family: Arial;
-    background: #f4f4f4;
-    display: flex;
-    justify-content: center;
-    margin-top: 100px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e2e8f0;
 }
 
+/* Container */
 .container {
-    background: white;
-    padding: 30px;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
 }
 
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Input */
 input {
-    padding: 10px;
-    width: 200px;
-    margin-right: 10px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-bottom: 15px;
+  font-size: 14px;
 }
 
+/* Botões */
 button {
-    padding: 10px;
-    cursor: pointer;
-    margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 10px;
 }
 
+button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* Botão limpar */
+button:last-of-type {
+  background: #475569;
+}
+
+button:last-of-type:hover {
+  background: #334155;
+}
+
+/* Resultado */
 #resultado {
-    margin-top: 20px;
-    text-align: left;
+  margin-top: 20px;
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+/* IA */
+#ia {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  background: rgba(59,130,246,0.1);
+  border-left: 4px solid #3b82f6;
+  font-size: 14px;
+}
+
+/* Destaque */
+strong {
+  color: #3b82f6;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* Responsivo */
+@media (max-width: 500px) {
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
 }

@@ -2,19 +2,28 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Consulta de CEP</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="container">
-        <h1>Consulta de CEP</h1>
+        <h1>🔎 Consulta de CEP</h1>
 
-        <input type="text" id="cep" placeholder="Digite o CEP">
+        <input 
+            type="text" 
+            id="cep" 
+            placeholder="Digite o CEP (ex: 01001000)" 
+            maxlength="8"
+            oninput="this.value = this.value.replace(/\D/g, '')"
+        >
+
         <button onclick="buscarCEP()">Buscar</button>
         <button onclick="limpar()">Limpar</button>
 
         <div id="resultado"></div>
+
         <div id="ia"></div>
     </div>
 
